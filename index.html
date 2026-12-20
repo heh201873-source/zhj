@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#100d18">
-    <meta name="description" content="一份特别的生日祝福">
-    <title>祝你天天牛逼 · 生日快乐</title>
+    <meta name="description" content="一份特别的圣诞祝福">
+    <title>祝赵慧娟天天nb · 圣诞快乐</title>
     <style>
       :root {
         color-scheme: dark;
@@ -24,9 +24,9 @@
         overflow-x: hidden;
         color: var(--ivory);
         background:
-          radial-gradient(ellipse at 50% 43%, rgba(119, 68, 92, 0.26), transparent 44%),
-          radial-gradient(ellipse at 50% 100%, rgba(142, 93, 42, 0.16), transparent 42%),
-          linear-gradient(155deg, #100d18 5%, #1c1421 52%, #100d18 100%);
+          radial-gradient(ellipse at 50% 43%, rgba(42, 112, 72, 0.25), transparent 44%),
+          radial-gradient(ellipse at 50% 100%, rgba(145, 55, 55, 0.16), transparent 42%),
+          linear-gradient(155deg, #09130f 5%, #14251b 52%, #09110e 100%);
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
       }
 
@@ -53,7 +53,7 @@
       }
 
       body::after {
-        background: radial-gradient(ellipse at center, transparent 32%, rgba(5, 4, 9, 0.48) 100%);
+        background: radial-gradient(ellipse at center, transparent 32%, rgba(3, 8, 6, 0.48) 100%);
       }
 
       .scene {
@@ -284,12 +284,12 @@
     <canvas id="confetti" aria-hidden="true"></canvas>
     <main class="scene">
       <div class="halo" aria-hidden="true"></div>
-      <section class="card" aria-labelledby="birthday-title">
-        <p class="eyebrow">A WISH FOR YOU</p>
-        <h1 id="birthday-title">生日快乐</h1>
+      <section class="card" aria-labelledby="christmas-title">
+        <p class="eyebrow">MERRY CHRISTMAS</p>
+        <h1 id="christmas-title">圣诞快乐</h1>
         <div class="ornament" aria-hidden="true"><span></span></div>
-        <p class="wish">祝你天天牛逼</p>
-        <p class="note">愿你热爱奔赴，想要的都拥有。</p>
+        <p class="wish">祝赵慧娟天天nb</p>
+        <p class="note">愿你的冬日有暖意，心中有星光。</p>
         <button class="replay" id="replay" type="button">再放一次祝福烟花</button>
       </section>
     </main>
@@ -299,7 +299,7 @@
         const context = canvas.getContext("2d");
         const replay = document.getElementById("replay");
         const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-        const colors = ["#f5d894", "#fff4d6", "#d99b69", "#cf7991", "#ffffff"];
+        const colors = ["#f5d894", "#fff4d6", "#c84f4f", "#75b685", "#ffffff"];
         let particles = [];
         let frame = 0;
         let width = 0;
